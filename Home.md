@@ -1,6 +1,8 @@
-# Welcome to the caterpillar wiki!
+# Caterpillar Proxy Wiki
 
-## Documents
+Caterpillar Proxy - The simple and parasitic web proxy with SPAM filter (formerly, php-httpproxy)
+
+## See also
 * Fediverse
 * Stateful mode
 
