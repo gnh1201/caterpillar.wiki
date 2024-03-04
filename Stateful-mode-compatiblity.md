@@ -1,0 +1,9 @@
+## Stateful mode compatiblity
+
+| Web Hosting Provider | Country | Stateless | Stateful |
+|----------------------|---------|-----------|----------|
+| Cafe24 [#](https://www.cafe24.com/)              | KR      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
+| DonWeb [#](https://donweb.com/es-int/)              | AR      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
+| VIETNIX [#](https://vietnix.vn/)             | VN      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
+| Dewlance [#](https://www.dewlance.com/)            | UK      | :heavy_check_mark: Yes       | :x: No       |
+| HyperHost [#](https://hyperhost.ua/en)           | UA      | :heavy_check_mark: Yes       | :x: No       |
