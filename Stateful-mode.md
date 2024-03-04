@@ -1,4 +1,6 @@
-## Stateful mode compatibility
+# Stateful mode
+
+## Compatibility
 
 | Web Hosting Provider | Country | Stateless | Stateful |
 |----------------------|---------|-----------|----------|
@@ -8,4 +10,8 @@
 | Dewlance [#](https://www.dewlance.com/)            | UK      | :heavy_check_mark: Yes       | :x: No       |
 | HyperHost [#](https://hyperhost.ua/en)           | UA      | :heavy_check_mark: Yes       | :x: No       |
 
-Tested in 2024-03-04
+Tested in 2024-03-04.
+
+## Report abuse
+* ActivityPub [@gnh1201@catswords.social](https://catswords.social/@gnh1201)
+* abuse@catswords.net
