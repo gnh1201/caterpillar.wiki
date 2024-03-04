@@ -1,4 +1,5 @@
 # Fediverse
+This document covers how to block spam using Caterpillar in web applications using the federation based on the ActivityPub protocol (referred to as Fediverse), such as Mastodon, Misskey, Pleroma.
 
 ## Spam filtering strategy (Fediverse only)
 * [K-Anonymity](https://en.wikipedia.org/wiki/K-anonymity) test - Estimating whether the characters has been arranged by humans. (use [Have I Been Pwned](https://haveibeenpwned.com/Passwords))
@@ -45,3 +46,7 @@ LIBREY_APIURL=
 ### In NGINX configuration
 1. Check your port number of Caterpillar (default: 5555)
 1. In NGINX configuration (e.g. `/etc/nginx/conf.d/mastodon.conf`), edit the `proxy_pass` like a `proxy_pass http://localhost:5555`
+
+## Report abuse
+* ActivityPub [@gnh1201@catswords.social](https://catswords.social/@gnh1201)
+* abuse@catswords.net
