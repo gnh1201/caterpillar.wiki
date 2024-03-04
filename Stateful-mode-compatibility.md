@@ -1,4 +1,4 @@
-## Stateful mode compatiblity
+## Stateful mode compatibility
 
 | Web Hosting Provider | Country | Stateless | Stateful |
 |----------------------|---------|-----------|----------|
