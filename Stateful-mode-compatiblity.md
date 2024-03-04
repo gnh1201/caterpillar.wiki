@@ -7,3 +7,5 @@
 | VIETNIX [#](https://vietnix.vn/)             | VN      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
 | Dewlance [#](https://www.dewlance.com/)            | UK      | :heavy_check_mark: Yes       | :x: No       |
 | HyperHost [#](https://hyperhost.ua/en)           | UA      | :heavy_check_mark: Yes       | :x: No       |
+
+Tested in 2024-03-04
