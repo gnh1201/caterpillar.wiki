@@ -1,4 +1,5 @@
 # Stateful mode
+The default transmission mode is stateless. However, the stateless mode is affected by environment variables such as `max_upload_size` which limits the transmission capacity. This can be bypassed through the stateful mode.
 
 ## Compatibility
 
