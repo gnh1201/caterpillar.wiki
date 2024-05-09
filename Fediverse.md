@@ -11,7 +11,7 @@ This document covers how to block spam using Caterpillar in web applications usi
 * RepeatedNumber3 - Detect a repeated numbers 3 times or more.
 * SSL decryption (MITM) when relaying to federated servers.
 
-The strategies were implemented to respond to [the Fediverse Spam Attacks which started on the 15th of February](https://github.com/Mastodon-DE/blocklists/blob/main/spam%2F2024-02-15%2F2024-02-15-spam-mute-list.md).
+The strategies were implemented to respond to the Fediverse Spam Attacks which started on the 15th of February. [#](https://github.com/Mastodon-DE/blocklists/blob/main/spam%2F2024-02-15%2F2024-02-15-spam-mute-list.md) [#](https://qiita.com/gnh1201/items/09f4081f84610db3a9d3)
 
 ## Example of settings.ini (.env)
 ```
