@@ -30,7 +30,7 @@ PROXY_PASS=http://127.0.0.1:3000
 DICTIONARY_FILE=words_alpha.txt
 TRUECAPTCHA_USERID=
 TRUECAPTCHA_APIKEY=
-LIBREY_APIURL=
+LIBREY_APIURL=https://search.catswords.net
 ```
 
 ## For Mastodon users
