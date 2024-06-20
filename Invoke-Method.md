@@ -1,5 +1,6 @@
 # Invoke Method
 
+## How to use
 The Invoke Method feature has been supported since Caterpillar Proxy version 0.1.5.17. This feature allows you to remotely call functions defined on the server.
 
 First, create a request in JSON format as shown below. Save it as a file named phpversion.json.
