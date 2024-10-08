@@ -34,7 +34,7 @@ TRUECAPTCHA_USERID=YOUR_TRUECAPTCHA_USERID
 TRUECAPTCHA_APIKEY=YOUR_TRUECAPTCHA_APIKEY
 LIBREY_APIURL=https://serp.catswords.net
 DICTIONARY_FILE=/usr/local/src/english-words/words_alpha.txt
-BAD_DOMAINS=krsw-wiki.org,midokuriserver.github.io
+BAD_DOMAIN=krsw-wiki.org,midokuriserver.github.io
 USE_EXTENSIONS=fediverse.Fediverse
 ```
 
