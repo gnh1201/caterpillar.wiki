@@ -13,7 +13,7 @@ Caterpillar Proxy - The simple web debugging proxy (formerly, php-httpproxy)
 * [File Upload Attack Test with Caterpillar Proxy](https://youtu.be/sPZOCgYtLRw)
 
 ## Report abuse
-- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
+- [GitHub Security Advisories](https://github.com/gnh1201/caterpillar/security)
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 - XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
