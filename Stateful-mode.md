@@ -1,9 +1,9 @@
 # Stateful mode
 The default transmission mode is stateless. However, the stateless mode is affected by environment variables such as `max_upload_size` which limits the transmission capacity. This can be bypassed through the stateful mode.
 
-## Compatibility
+## Shared Hosting Compatibility
 
-| Web Hosting Provider | Country | Stateless | Stateful |
+| Provider | Country | Stateless | Stateful |
 |----------------------|---------|-----------|----------|
 | Cafe24 [#](https://www.cafe24.com/)              | KR      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
 | DonWeb [#](https://donweb.com/es-int/)              | AR      | :heavy_check_mark: Yes       | :heavy_check_mark: Yes      |
