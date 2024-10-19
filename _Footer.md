@@ -3,7 +3,7 @@ This document may contain outdated content. For the latest information, please c
 * https://catswords-oss.rdbl.io/
 
 ### Report abuse or collaborate with us
-- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
+- [GitHub Security Advisories (github.com/gnh1201/caterpillar)](https://github.com/gnh1201/caterpillar/security)
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 - XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
