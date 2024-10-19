@@ -1,3 +1,7 @@
+### Outdated content warning
+This document may contain outdated content. For the latest information, please contact us directly or refer to the webpage below.
+* https://catswords-oss.rdbl.io/
+
 ### Report abuse or collaborate with us
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
 - abuse@catswords.net
